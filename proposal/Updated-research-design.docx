@@ -1,0 +1,20 @@
+Updated Research Design Notes (Nov 28, 2026)
+After reviewing our original proposal, our group made a few adjustments so that our survey and final report stay consistent.
+1. Fixed Research Questions
+Research questions didn't fully match our objectives. For the actual study and questionnaire, we are narrowing them down to match our three main variables across telebirr, Commercial Bank of Ethiopia (CBE), and Bank of Abyssinia (BoA):
+How does mobile banking payment usability affect customer satisfaction for telebirr, CBE, and BoA users?
+How does payment speed affect customer satisfaction for these platforms?
+Between usability and payment speed, which one has a stronger effect on customer satisfaction? (Note to group: check if we should phrase this as "combined effect" for multiple regression instead)
+2. Sampling & Who We Are Asking
+Where: Mainly AAU students (4Kilo and nearby campuses) and small shops around the 4Kilo area who accept mobile transfers.
+How: Convenience sampling basically approaching students and shop owners who actively use at least one of the three platforms.
+Target number: Around 30–40 valid responses (excluding the ~10–12 people we will ask during the pilot study).
+Potential issue: Most AAU students probably use CBE and telebirr way more than BoA, so we might end up with very few BoA responses.
+3. Variables We Are Measuring
+Payment Usability: How easy the app or USSD menu is to use, how clear the steps are, and whether people get stuck or make mistakes sending money.
+Payment Speed: How fast the transfer goes through, how long the SMS confirmation takes (especially on busy days/evenings), and whether it times out.
+Customer Satisfaction: Overall happiness with the service, if it meets their daily needs, and if they keep using it / recommend it.
+4. Ethics & Data Privacy
+We won't ask for names, phone numbers, or bank account details.
+People can skip or stop filling the form if they want.
+We will add a short consent checkbox at the top of the Google Form and paper copies.
