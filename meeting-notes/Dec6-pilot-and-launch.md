@@ -11,6 +11,6 @@
 ## Decisions Made
 - Switch final survey to bilingual (Amharic + English) before sharing publicly.
 - Target around 50–60 total responses for Wednesday Dec 9.
-- Student responses (~30–40) to be collected via AAU Telegram groups and campus chats.
+- Student responses (~20–30) to be collected via AAU Telegram groups and campus chats.
 - Merchant responses (~10–20) to be gathered around 4 Kilo shops (using phones or paper copies if needed).
-- Next check-in once responses get close to 60.
+- Next check-in once responses get close to 50.
