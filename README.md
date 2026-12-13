@@ -32,9 +32,3 @@ This study investigates how mobile banking payment usability and payment speed a
 - **Dataset:** `data/cleaned_survey_data.csv` (41 anonymized survey responses across telebirr, CBE, and BoA)
 - **Analysis & Visualization:** Python 3 (`pandas`, `numpy`, `scipy`, `matplotlib`)
 - **Report Writing & Slides:** Microsoft Word, PowerPoint / PDF
-
-## How to Reproduce the Analysis
-1. Clone this repository and open the root project folder in a terminal.
-2. Install the required Python libraries:
-   ```bash
-   pip install pandas scipy matplotlib
