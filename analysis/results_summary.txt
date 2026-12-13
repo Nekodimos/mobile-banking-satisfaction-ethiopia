@@ -1,0 +1,93 @@
+=== MOBILE BANKING SURVEY ANALYSIS (N = 41) ===
+
+--- TABLE 1: DEMOGRAPHICS & PLATFORM USAGE ---
+
+[Role]
+                       Count  Percent (%)
+Role                                     
+AAU Student               26         63.4
+Shopkeeper / Merchant     15         36.6
+
+[Age]
+       Count  Percent (%)
+Age                      
+18-24     23         56.1
+25-34     10         24.4
+34-45      5         12.2
+45+        3          7.3
+
+[Platform]
+          Count  Percent (%)
+Platform                    
+telebirr     20         48.8
+CBE          15         36.6
+BoA           6         14.6
+
+[Frequency]
+                    Count  Percent (%)
+Frequency                             
+Daily                  28         68.3
+A few times a week      7         17.1
+Once a week             6         14.6
+
+[Method]
+                   Count  Percent (%)
+Method                               
+Smartphone App        33         80.5
+Both (App & USSD)      7         17.1
+USSD Menu              1          2.4
+
+
+--- TABLE 2: RELIABILITY (CRONBACH'S ALPHA) ---
+            Construct  Items  Cronbach_Alpha
+    Payment Usability      2           0.841
+        Payment Speed      5           0.785
+Customer Satisfaction      4           0.876
+
+
+--- TABLE 3: OVERALL DESCRIPTIVE STATISTICS (1-5 SCALE) ---
+              count   mean    std   min  max
+Usability      41.0  4.012  0.918  1.00  5.0
+Speed          41.0  3.600  0.843  1.80  4.8
+Satisfaction   41.0  3.805  0.926  1.75  5.0
+
+
+--- TABLE 4: MEAN SCORES BY PLATFORM ---
+         Usability             Speed             Satisfaction            
+             count  mean   std count  mean   std        count  mean   std
+Platform                                                                 
+BoA              6  3.75  0.69     6  3.30  0.65            6  3.42  0.94
+CBE             15  3.87  0.93    15  3.27  0.90           15  3.75  1.03
+telebirr        20  4.20  0.97    20  3.94  0.74           20  3.96  0.85
+
+
+--- TABLE 5: MEAN SCORES BY AGE GROUP ---
+        N  Usability  Speed  Satisfaction
+Age                                      
+18-24  23       4.22   3.64          3.92
+25-34  10       4.00   3.64          3.72
+34-45   5       3.40   3.16          3.25
+45+     3       3.50   3.87          4.08
+
+
+--- TABLE 6: MEAN SCORES BY ROLE (STUDENTS VS SHOPKEEPERS) ---
+                        N  Usability  Speed  Satisfaction
+Role                                                     
+AAU Student            26       4.37   3.79          4.07
+Shopkeeper / Merchant  15       3.40   3.27          3.35
+
+
+--- TABLE 7: PEARSON CORRELATION WITH CUSTOMER SATISFACTION ---
+           Variable  Pearson_r p_value
+          Usability      0.598 0.00004
+              Speed      0.745 0.00000
+Usability <-> Speed      0.594 0.00004
+
+
+--- TABLE 8: MULTIPLE REGRESSION (PREDICTING CUSTOMER SATISFACTION) ---
+R-squared = 0.592 | Adjusted R-squared = 0.571 | F = 27.567 (p = 0.00000)
+
+           Predictor     B  Std_Error Std_Beta  t_value p_value
+Intercept (Constant) 0.451      0.474        -    0.951  0.3475
+           Usability 0.242      0.130     0.24    1.864  0.0701
+               Speed 0.662      0.142    0.602    4.673  0.0000

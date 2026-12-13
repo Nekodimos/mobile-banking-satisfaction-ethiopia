@@ -1,0 +1,15 @@
+# References (APA 7th Edition)
+
+Abdu, E., & Jing, L. (2017). Online banking and customer satisfaction in Ethiopia. *Advances in Social Science, Education and Humanities Research*, *121*, 276–282. Atlantis Press.
+
+Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. *MIS Quarterly*, *13*(3), 319–339. https://doi.org/10.2307/249008
+
+Fekadu, E. (2023). *Effect of digital banking on customer satisfaction: The case of Commercial Bank of Ethiopia in Addis Ababa* [Master's thesis, Addis Ababa University]. Addis Ababa University Institutional Repository. https://etd.aau.edu.et/server/api/core/bitstreams/68d77da7-7b21-42f1-8a18-eb1a72b7ce3c/content
+
+ID Tech Editorial Team. (2025, May 22). *Ethiopia launches Fayda digital ID system to cover 90 million citizens by 2027*. ID Tech. https://www.idtechwire.com/ethiopia-launches-fayda-digital-id-system-to-cover-90-million-citizens-by-2027/
+
+Kidest Moges. (2021). *Study of CBE’s mobile banking usage* [Master's thesis, Addis Ababa University]. Addis Ababa University Institutional Repository. https://etd.aau.edu.et/server/api/core/bitstreams/83ee58c2-fbfc-44fc-852c-46e02a07f8d2/content
+
+Shega. (n.d.). *Fayda digital ID to become mandatory for banking services as Ethiopia begins nationwide account harmonization*. https://shega.co/news/fayda-digital-id-to-become-mandatory-for-banking-services-as-ethiopia-begins-nationwide-account-harmonization
+
+Susilawaty, L., & Nicola, N. (2020). Pengaruh layanan perbankan digital pada kepuasan nasabah perbankan [The influence of digital banking services on banking customer satisfaction]. *Jurnal Manajemen Maranatha*, *19*(2), 179–190. https://doi.org/10.28932/jmm.v19i2.2478
