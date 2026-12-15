@@ -9,12 +9,11 @@ This study investigates how mobile banking payment usability and payment speed a
 | Name | ID | Role |
 | :--- | :--- | :--- |
 | Abrham Mehari | UGR/7169/17 | Literature Review, 4 Kilo Data Collection & Final Report Drafting |
-| Adonay Teferi | UGR/0128/17 | Instrument Design, Amharic Translation & Pilot Testing |
+| Adonay Teferi | UGR/0142/17 | Instrument Design, Amharic Translation & Pilot Testing |
 | Dawit Tekeba | UGR/2102/17 | Google Form Setup, Student Data Collection, Amharic Translation & Pilot Testing  |
 | Eyosiyas Daniel | UGR/6106/17 | Reference Verification, 4-Kilo Data Collection & Report Editing |
 | Nekodimos Million | UGR/1428/17 | Repository Management, Report Editing & Presentation Slides |
 
-*(Adjust any role above if your teammates handled different tasks!)*
 
 ## Repository Structure
 - `proposal/` – Initial research proposal and updated research design notes
